@@ -1,6 +1,7 @@
 Welcome to all of Probable Waffle skins!!!!
 this skins:
 Metapick Lisa: 1.0
+MetaxPlanet : 1.1
 Metapick Sushi Monsters: 2.0
 Metapick K1: 3.0
 Metapick MSM: 4.0
